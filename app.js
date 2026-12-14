@@ -1,4 +1,3 @@
-function getUser(db, id) {
-  var query = "SELECT * FROM users WHERE id = " + id;
-  return db.query(query);
+function deleteUser(db, id) {
+  return db.query("DELETE FROM users WHERE id = " + id);
 }
